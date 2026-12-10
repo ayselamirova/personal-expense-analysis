@@ -1,0 +1,1151 @@
+date,amount,category,payment_method,description
+2025-02-26,16.28,cafes/restaurants,card,Food delivery (Wolt)
+2025-08-31,21.18,groceries,card,Bazarstore
+2025-06-01,60.0,health,card,Gym membership
+2025-03-17,6.92,cafes/restaurants,card,Coffee to go
+2025-08-05,1.2,transport,card,Metro round trip (BakuCard)
+2025-03-11,1.2,transport,card,Metro round trip (BakuCard)
+2025-10-05,43.27,cafes/restaurants,card,Restaurant dinner
+2025-05-16,8.84,cafes/restaurants,cash,Coffee to go
+2025-04-23,9.55,cafes/restaurants,card,Coffee to go
+2025-04-13,42.07,groceries,card,Bravo supermarket
+2025-08-12,12.09,groceries,card,Araz market
+2025-12-01,8.98,cafes/restaurants,card,Coffee to go
+2025-10-23,6.34,grocery,card,Local bakery
+2025-03-25,13.73,groceries,cash,Araz market
+2025-08-31,42.8,cafes/restaurants,card,Cafe with friends
+2025-06-05,6.5,utilities,card,Water bill
+2025-10-24,13.38,groceries,cash,Araz market
+2025-04-01,1.2,transport,card,Metro round trip (BakuCard)
+2025-03-11,7.23,cafes/restaurants,card,Coffee to go
+2025-10-05,53.58,clothing,card,Online order (Trendyol)
+2025-09-26,29.97,other,card,Household items
+2025-06-25,1.2,transport,Card,Metro round trip (BakuCard)
+2025-08-16,122.47,clothing,card,LC Waikiki
+2025-10-28,1.2,transport,card,Metro round trip (BakuCard)
+2025-07-08,1.2,transport,card,Metro round trip (BakuCard)
+2025-07-03,12.27,transport,card,Taxi (Bolt)
+2025-10-13,1.2,transport,card,Metro round trip (BakuCard)
+2025-02-03,14.81,groceries,cash,Local bakery
+2025-09-18,1.2,transport,card,Metro round trip (BakuCard)
+2025-04-24,13.15,groceries,card,Bravo supermarket
+2025-10-22,3.81,groceries,card,Green market
+2025-01-16,8.21,transport,card,Taxi (Bolt)
+2025-09-17,23.28,cafes/restaurants,card,Food delivery (Wolt)
+2025-12-25,8.86,cafe,card,Coffee to go
+2025-08-26,1.2,transport,card,Metro round trip (BakuCard)
+2025-07-01,11.36,groceries,,Local bakery
+2025-06-01,60.0,health,card,Gym membership
+2025-06-27,6.67,cafes/restaurants,card,Coffee to go
+2025-06-23,8.04,cafes/restaurants,,Coffee to go
+2025-05-30,7.79,cafes/restaurants,card,Coffee to go
+2025-11-24,6.77,groceries,card,Bravo supermarket
+2025-06-15,44.03,cafes/restaurants,cash,Restaurant dinner
+2025-11-12,5.99,Entertainment ,card,Music subscription
+2025-10-11,35.18,cafes/restaurants,cash,Cafe with friends
+2025-10-11,9.82,transport,card,Taxi (Bolt)
+2025-05-17,32.74,entertainment,cash,Cinema
+2025-01-23,1.2,transport,card,Metro round trip (BakuCard)
+2025-05-25,11.2,transport,card,Taxi (Bolt)
+2025-04-03,6.15,cafes/restaurants,card,Coffee to go
+2025-11-18,1.2,transport,card,Metro round trip (BakuCard)
+2025-09-27,17.03,transport,card,Taxi (Bolt)
+2025-06-23,13.27,groceries,cash,Green market
+2025-01-17,9.05,groceries,card,Bazarstore
+2025-01-09,1.2,transport,card,Metro round trip (BakuCard)
+2025-01-14,7.55,transport,card,Taxi (Bolt)
+2025-07-03,8.69,utilities,card,Azerigas bill
+2025-02-25,1.2,transport,card,Metro round trip (BakuCard)
+2025-03-23,32.27,entertainment,card,Concert ticket
+2025-11-03,23.5,utilities,card,Azerishiq bill
+2025-08-28,8.16,cafes/restaurants,card,Coffee to go
+2025-07-21,1.2,transport,card,Metro round trip (BakuCard)
+2025-09-02,28.82,,cash,Gift
+2025-09-02,1.2,transport,card,Metro round trip (BakuCard)
+2025-05-18,42.77,cafes/restaurants,card,Cafe with friends
+2025-09-09,11.02,groceries,card,Local bakery
+2025-09-13,27.26,cafes/restaurants,cash,Food delivery (Wolt)
+2025-04-07,25.0,mobile/internet,card,Home internet
+2025-02-20,9.5,cafes/restaurants,card,Coffee to go
+2025-04-15,13.02,groceries,cash,Bravo supermarket
+2025-09-05,15.36,groceries,card,Bravo supermarket
+2025-01-18,32.28,Entertainment ,cash,Cinema
+2025-05-14,1.2,transport,card,Metro round trip (BakuCard)
+2025-09-08,1.2,transport,card,Metro round trip (BakuCard)
+2025-03-05,7.68,transport,card,Taxi (Bolt)
+2025-09-19,8.09,cafes/restaurants,cash,Coffee to go
+2025-05-27,9.96,groceries,cash,Local bakery
+2025-12-18,1.2,transport,card,Metro round trip (BakuCard)
+2025-02-13,73.93,health,card,Doctor visit
+2025-09-07,27.91,cafes/restaurants,card,Food delivery (Wolt)
+2025-02-04,5.73,cafes/restaurants,cash,Coffee to go
+2025-09-03,16.02,groceries,card,Green market
+2025-01-29,1.2,transport,card,Metro round trip (BakuCard)
+2025-03-26,7.59,cafes/restaurants,card,Coffee to go
+2025-03-19,1.2,transport,card,Metro round trip (BakuCard)
+2025-03-27,1.2,transport,card,Metro round trip (BakuCard)
+2025-08-03,10.39,transport,card,Taxi (Bolt)
+2025-04-01,9.03,transport,card,Taxi (Bolt)
+2025-04-27,26.35,cafes/restaurants,card,Cafe with friends
+2025-05-03,19.15,utilities,card,Azerigas bill
+2025-04-15,1.2,transport,card,Metro round trip (BakuCard)
+2025-02-06,8.08,transport,card,Taxi (Bolt)
+2025-06-05,14.04,groceries,cash,Local bakery
+2025-03-18,105.1,clothing,card,LC Waikiki
+2025-06-20,36.99,other,cash,Haircut
+2025-07-11,11.09,transport,card,Taxi (Bolt)
+2025-09-09,1.2,transport,card,Metro round trip (BakuCard)
+2025-10-07,16.49,groceries,cash,Araz market
+2025-02-01,109.89,clothing,card,LC Waikiki
+2025-10-18,28.37,groceries,cash,Bazarstore
+2025-04-30,5.76,cafes/restaurants,card,Coffee to go
+2025-01-11,31.6,cafes/restaurants,cash,Restaurant dinner
+2025-08-25,10.49,transport,card,Taxi (Bolt)
+2025-05-06,1.2,transport,card,Metro round trip (BakuCard)
+2025-11-10,13.07,groceries,card ,Green market
+2025-12-20,20.55,entertainment,card,Cinema
+2025-09-07,25.0,internet,card,Home internet
+2025-02-05,12.24,groceries,card,Bravo supermarket
+2025-11-13,1.2,transport,card,Metro round trip (BakuCard)
+2025-07-04,1.2,transport,card,Metro round trip (BakuCard)
+2025-01-30,1.2,transport,card,Metro round trip (BakuCard)
+2025-04-10,25.26,cafes/restaurants,card,
+2025-11-14,7.96,cafes/restaurants,card,Coffee to go
+2025-11-25,9.01,groceries,card,Araz market
+2025-08-07,10.12,groceries,card,Bazarstore
+2025-12-19,8.35,grocery,card,Bazarstore
+2025-02-20,12.58,groceries,cash,Local bakery
+2025-10-05,26.08,groceries,card,Green market
+2025-11-25,1.2,transport,card,Metro round trip (BakuCard)
+2025-07-10,6.78,cafes/restaurants,card,Coffee to go
+2025-09-18,1.2,transport,card,Metro round trip (BakuCard)
+2025-02-10,4.21,other,card,Gift
+2025-04-24,16.38,cafes/restaurants,card,Food delivery (Wolt)
+2025-10-19,38.92,cafes/restaurants,card,Food delivery (Wolt)
+2025-06-08,38.95,cafes/restaurants,cash,Restaurant dinner
+2025-01-04,19.07,groceries,card,Green market
+2025-05-26,1.2,transport,card,Metro round trip (BakuCard)
+2025-04-10,1.2,transportation,card,Metro round trip (BakuCard)
+2025-03-05,1.2,transport,card,Metro round trip (BakuCard)
+2025-01-19,32.71,cafes/restaurants,card,Food delivery (Wolt)
+2025-09-01,14.45,education,card,Printing & copies
+2025-07-23,8.69,transport,card,Taxi (Bolt)
+2025-04-06,14.4,education,cash,Printing & copies
+2025-05-25,21.71,education,cash,Books
+2025-10-30,1.2,transport,card,Metro round trip (BakuCard)
+2025-10-18,24.17,cafes/restaurants,card,Food delivery (Wolt)
+2025-11-25,118.65,clothing,card,Shoes store
+2025-03-27,22.01,cafes/restaurants,card,Food delivery (Wolt)
+2025-12-12,1.2,transport,card,Metro round trip (BakuCard)
+2025-04-16,8.05,cafes/restaurants,card,Coffee to go
+2025-09-15,120.0,education,card,Online course (Coursera)
+2025-10-14,1.2,transport,card,Metro round trip (BakuCard)
+2025-03-08,13.88,groceries,cash,Local bakery
+2025-08-21,16.12,groceries,cash,Araz market
+2025-06-27,1.2,transport,card,Metro round trip (BakuCard)
+2025-07-03,18.42,utilities,card,Azerishiq bill
+2025-11-07,1.2,transport,card,Metro round trip (BakuCard)
+2025-04-03,1.2,transport,card,Metro round trip (BakuCard)
+2025-03-14,13.01,groceries,card,Local bakery
+2025-06-28,27.26,groceries,card,Green market
+2025-05-19,1.2,transport,card,Metro round trip (BakuCard)
+2025-01-28,1.2,transport,card,Metro round trip (BakuCard)
+2025-01-29,1.2,transport,card,Metro round trip (BakuCard)
+2025-09-27,26.1,cafes/restaurants,card,Cafe with friends
+2025-11-01,60.0,health,card,Gym membership
+2025-04-03,25.57,utilities,card,Azerishiq bill
+2025-10-22,1.2,transport,card ,Metro round trip (BakuCard)
+2025-06-03,1.2,transport,card,Metro round trip (BakuCard)
+2025-05-23,1.2,transport,card,Metro round trip (BakuCard)
+2025-03-03,11.99,transport,card,Taxi (Bolt)
+2025-12-16,12.15,groceries,card,Bravo supermarket
+2025-01-26,32.31,groceries,cash,Local bakery
+2025-11-12,7.34,groceries,cash,Green market
+2025-02-13,8.58,cafes/restaurants,card,Coffee to go
+2025-03-31,46.21,other,cash,Haircut
+2025-10-13,8.05,cafes/restaurants,card,Coffee to go
+2025-09-22,16.63,groceries,cash,Green market
+2025-03-18,1.2,transport,card,Metro round trip (BakuCard)
+2025-02-14,6.91,groceries,card,Bazarstore
+2025-08-12,1.2,transport,card,Metro round trip (BakuCard)
+2025-04-05,39.99,entertainment,card,Cinema
+2025-12-14,14.4,transport,card,Taxi (Bolt)
+2025-02-13,19.08,cafes/restaurants,card,Food delivery (Wolt)
+2025-12-09,7.73,cafes/restaurants,card,Coffee to go
+2025-12-02,32.82,other,card,Haircut
+2025-08-13,3.19,groceries,card,
+2025-05-03,23.24,utilities,card,Azerishiq bill
+2025-08-23,14.91,transport,card,
+2025-03-27,4.66,groceries,cash,Bravo supermarket
+2025-11-03,37.4,utilities,card,Azerigas bill
+2025-05-12,14.12,groceries,card,
+2025-10-30,7.83,cafes/restaurants,card ,Coffee to go
+2025-06-30,9.85,groceries,card,Bravo supermarket
+2025-08-12,9.99,entertainment,card,Streaming subscription
+2025-07-10,17.33,groceries,card,Bazarstore
+2025-09-24,1.2,transport,card,Metro round trip (BakuCard)
+2025-06-29,23.01,entertainment,cash,Cinema
+2025-03-01,38.84,cafes/restaurants,card,Cafe with friends
+2025-03-07,8.59,cafes/restaurants,card,Coffee to go
+2025-02-27,12.38,transport,card,Taxi (Bolt)
+2025-10-07,9.67,transport,card,Taxi (Bolt)
+2025-12-26,10.64,groceries,card,Green market
+2025-08-01,1.2,transport,card,Metro round trip (BakuCard)
+2025-08-17,23.69,entertainment,cash,Concert ticket
+2025-01-26,26.28,cafes/restaurants,cash,Cafe with friends
+2025-10-02,1.2,transport,card,Metro round trip (BakuCard)
+2025-03-08,46.31,cafes/restaurants,card,Cafe with friends
+2025-10-31,1.2,transport,card,Metro round trip (BakuCard)
+2025-12-10,1.2,transport,card,Metro round trip (BakuCard)
+2025-12-19,,cafes/restaurants,card,Coffee to go
+2025-08-31,24.52,entertainment,cash,Cinema
+2025-01-13,12.46,groceries,card,Bravo supermarket
+2025-01-11,16.39,transport,card,Taxi (Bolt)
+2025-10-07,1.2,transport,card,Metro round trip (BakuCard)
+2025-02-12,1.2,transport,card,Metro round trip (BakuCard)
+2025-01-18,9.91,transport,card,Taxi (Bolt)
+2025-10-16,1.2,transport,card,Metro round trip (BakuCard)
+2025-04-12,9.99,Entertainment ,card,Streaming subscription
+2025-06-19,1.2,transport,card,Metro round trip (BakuCard)
+2025-07-25,11.78,groceries,cash,Bravo supermarket
+2025-06-18,12.04,groceries,card,Bazarstore
+2025-04-28,12.83,groceries,card,Green market
+2025-08-07,8.57,cafes/restaurants,cash,Coffee to go
+2025-01-02,1.2,transport,card,Metro round trip (BakuCard)
+2025-06-24,10.93, groceries ,card,Araz market
+2025-06-25,16.79,groceries,cash,Bravo supermarket
+2025-05-20,17.46,groceries,cash,Green market
+2025-12-25,1.2,transport,card,Metro round trip (BakuCard)
+2025-08-26,9.82,groceries,card,Bazarstore
+2025-12-12,5.99,entertainment,card,Music subscription
+2025-10-29,9.82,groceries,card,Bazarstore
+2025-04-02,6.38,transport,card,Taxi (Bolt)
+2025-10-24,7.52,cafes/restaurants,card,Coffee to go
+2025-09-03,12.6,utilities,card,Azerigas bill
+2025-01-19,11.51,transport,card,Taxi (Bolt)
+2025-04-11,9.75,transport,card,Taxi (Bolt)
+2025-06-04,15.23,,card,Araz market
+2025-04-26,34.85,cafes/restaurants,cash,Cafe with friends
+2025-01-21,11.07,groceries,card,Bravo supermarket
+2025-05-05,1.2,transport,card,Metro round trip (BakuCard)
+2025-07-24,1.2,transport,card,Metro round trip (BakuCard)
+2025-05-13,11.25,groceries,cash,Bravo supermarket
+2025-02-03,29.34,utilities,card,Azerishiq bill
+2025-02-24,22.66,cafes/restaurants,card,Food delivery (Wolt)
+2025-07-05,32.88,groceries,card,Bravo supermarket
+2025-08-30,34.43,cafes/restaurants,card,Restaurant dinner
+2025-08-22,1.2,transport,card,Metro round trip (BakuCard)
+2025-07-01,60.0,health,CASH,Gym membership
+2025-04-24,6.75,cafes/restaurants,cash,Coffee to go
+2025-05-22,1.2,transport,card,Metro round trip (BakuCard)
+2025-08-19,13.7,groceries,card,Araz market
+2025-08-04,20.73,groceries,card,Araz market
+2025-03-18,7.0,cafes/restaurants,card,Coffee to go
+2025-05-30,1.2,transport,card,Metro round trip (BakuCard)
+2025-08-20,13.7,groceries,card,Green market
+2025-05-19,10.38,groceries,cash,Bravo supermarket
+2025-07-30,1.2,transport,card,Metro round trip (BakuCard)
+2025-06-09,24.27,cafes/restaurants,card,Food delivery (Wolt)
+2025-01-21,21.83,other,card,Household items
+2025-07-09,14.68,groceries,card,Bazarstore
+2025-01-22,9.33,groceries,card,Bazarstore
+2025-08-19,1.2,transport,card,Metro round trip (BakuCard)
+2025-07-11,1.2,transport,card,Metro round trip (BakuCard)
+2025-01-05,31.7,groceries,card,Bazarstore
+2025-05-10,15.0,internet,card,Mobile plan
+2025-07-08,7.36,cafes/restaurants,card,Coffee to go
+2025-01-14,1.2,transport,card,Metro round trip (BakuCard)
+2025-04-14,1.2,transport,card,Metro round trip (BakuCard)
+2025-08-09,10.77,transport,card,Taxi (Bolt)
+2025-11-20,9.65,groceries,card,Local bakery
+2025-12-09,12.26,groceries,card,Bazarstore
+2025-09-26,1.2,transport,card,Metro round trip (BakuCard)
+2025-10-28,19.93,other,cash,Haircut
+2025-05-21,17.17,groceries,card,Bazarstore
+2025-04-27,12.93,transport,card,Taxi (Bolt)
+2025-12-10,15.0,Mobile/Internet,card,Mobile plan
+2025-11-30,22.1,groceries,card,Araz market
+2025-04-02,11.35,groceries,cash,Local bakery
+2025-03-16,33.88,cafes/restaurants,card,Restaurant dinner
+2025-04-12,29.75,other,cash,Cash withdrawal fee
+2025-01-02,15.08,groceries,cash,Local bakery
+2025-01-03,53.29,utilities,card,Azerigas bill
+2025-10-22,6.8,transport,card,Taxi (Bolt)
+2025-03-28,1.2,transport,card,Metro round trip (BakuCard)
+2025-05-03,26.66,groceries,cash,Local bakery
+2025-03-10,1.2,transport,card,Metro round trip (BakuCard)
+2025-11-14,10.96,other,cash,Household items
+2025-05-31,32.4,cafes/restaurants,card,Restaurant dinner
+2025-08-02,23.56,entertainment,card,Bowling
+2025-12-16,1.2,transport,card,Metro round trip (BakuCard)
+2025-04-01,7.38,cafes/restaurants,cash,Coffee to go
+2025-08-16,31.38,groceries,card,Bravo supermarket
+2025-04-29,1.2,transport,card,Metro round trip (BakuCard)
+2025-09-04,1.2,transport,card,Metro round trip (BakuCard)
+2025-05-25,19.24,entertainment,cash,Concert ticket
+2025-11-04,1.2,transport,card,Metro round trip (BakuCard)
+2025-12-22,1.2,transport,card ,Metro round trip (BakuCard)
+2025-03-22,12.36,transport,card,Taxi (Bolt)
+2025-01-10,15.0,mobile/internet,card,Mobile plan
+2025-12-08,1.2,transport,card,Metro round trip (BakuCard)
+2025-01-16,17.12,,cash,Bravo supermarket
+2025-02-04,1.2,transport,card,Metro round trip (BakuCard)
+2025-01-18,40.42,cafes/restaurants,cash,Food delivery (Wolt)
+2025-12-09,1.2,transport,card,
+2025-03-10,15.0,mobile/internet,card,Mobile plan
+2025-02-09,2.9,groceries,cash,Bravo supermarket
+2025-06-26,15.05,education,cash,Books
+2025-09-16,21.85,groceries,cash,Local bakery
+2025-05-17,15.33,transport,card,Taxi (Bolt)
+2025-01-24,1.2,transport,card,Metro round trip (BakuCard)
+2025-08-07,25.0,mobile/internet,card,Home internet
+2025-06-21,31.38,Entertainment ,card,Boulevard rides
+2025-08-03,12.5,utilities,card,Azerigas bill
+2025-05-25,22.18,health,cash,Pharmacy
+2025-11-28,11.75,transport,card,Taxi (Bolt)
+2025-08-15,11.56, groceries ,cash,Local bakery
+2025-04-19,13.96,transport,card,Taxi (Bolt)
+2025-05-08,1.2,transportation,card,Metro round trip (BakuCard)
+2025-09-23,1.2,transport,card,Metro round trip (BakuCard)
+2025-08-13,1.2,transport,card,Metro round trip (BakuCard)
+2025-08-29,15.72,groceries,card,Araz market
+2025-05-21,1.2,transport,card,Metro round trip (BakuCard)
+2025-07-20,19.29,,cash,Pharmacy
+2025-04-20,20.42,groceries,card,Bravo supermarket
+2025-08-06,1.2,transport,card,Metro round trip (BakuCard)
+2025-01-20,18.43,groceries,card,Green market
+2025-10-25,50.0,cafes/restaurants,cash,Cafe with friends
+2025-02-01,60.0,health,card,Gym membership
+2025-10-21,7.89,cafe,card,Coffee to go
+2025-04-11,12.8,groceries,card,Green market
+2025-09-26,6.61,cafes/restaurants,card,Coffee to go
+2025-03-29,18.13,entertainment,cash,Boulevard rides
+2025-11-22,71.7,clothing,card,Online order (Trendyol)
+2025-08-01,10.77,transport,card,Taxi (Bolt)
+2025-09-03,1.2,transport,card,Metro round trip (BakuCard)
+2025-03-01,31.34,groceries,card,Local bakery
+2025-08-11,15.04,groceries,card,Local bakery
+2025-06-03,25.7,utilities,card,Azerishiq bill
+2025-02-05,1.2,transport,card,Metro round trip (BakuCard)
+2025-11-14,1.2,transport,card,Metro round trip (BakuCard)
+2025-11-17,22.81,health,card,Pharmacy
+2025-07-06,24.87,cafes/restaurants,card,Restaurant dinner
+2025-06-22,8.73,transport,card,Taxi (Bolt)
+2025-12-25,2.39,groceries,card,Bravo supermarket
+2025-10-21,8.07,groceries,card,Local bakery
+2025-03-24,12.39,groceries,card,Local bakery
+2025-12-24,13.93,groceries,cash,Bazarstore
+2025-07-09,22.99,health,card,Pharmacy
+2025-07-15,1.2,transport,card,Metro round trip (BakuCard)
+2025-07-07,44.8,other,cash,Gift
+2025-10-28,10.44,transport,card,Taxi (Bolt)
+2025-02-13,1.2,transport,card,Metro round trip (BakuCard)
+2025-10-26,15.92,transport,card,Taxi (Bolt)
+2025-12-05,6.5,utilities,card,Water bill
+2025-11-05,6.5,utilities,card,Water bill
+2025-07-20,12.02,transport,card,Taxi (Bolt)
+2025-08-18,8.38,cafes/restaurants,card,Coffee to go
+2025-09-25,13.65,groceries,cash,Bazarstore
+2025-01-11,27.85,groceries,card,Bravo supermarket
+2025-08-28,8.16,cafes/restaurants,card,Coffee to go
+2025-02-24,9.26,groceries,card,Bazarstore
+2025-03-19,8.24,cafes/restaurants,cash,Coffee to go
+2025-04-06,53.37,cafes/restaurants,cash,Food delivery (Wolt)
+2025-04-21,1.2,transport,card,Metro round trip (BakuCard)
+2025-04-15,7.12,cafes/restaurants,card,Coffee to go
+2025-09-20,35.77,cafes/restaurants,cash,Cafe with friends
+2025-09-30,6.94,cafes/restaurants,card,Coffee to go
+2025-10-30,15.54,groceries,cash,Bazarstore
+2025-05-02,12.84,groceries,card,Green market
+2025-10-27,9.34,groceries,card,Bravo supermarket
+2025-10-24,7.8,transport,card,Taxi (Bolt)
+2025-06-17,1.2,transport,card,Metro round trip (BakuCard)
+2025-05-30,11.05,groceries,card,Araz market
+2025-08-21,7.15,cafes/restaurants,card,Coffee to go
+2025-07-22,9.95,groceries,card,Bazarstore
+2025-01-21,10.94,transport,card,Taxi (Bolt)
+2025-05-17,41.02,cafes/restaurants,card,Restaurant dinner
+2025-06-12,10.84,groceries,card,Green market
+2025-12-01,14.61,groceries,card,Local bakery
+2025-10-21,9.02,transport,card,Taxi (Bolt)
+2025-03-21,6.47,cafes/restaurants,cash,Coffee to go
+2025-10-02,7.35,cafes/restaurants,card,Coffee to go
+2025-04-08,1.2,transport,card,Metro round trip (BakuCard)
+2025-05-22,12.81,groceries,card,Araz market
+2025-03-12,9.99,entertainment,card,Streaming subscription
+2025-03-15,36.9,cafes/restaurants,card,Restaurant dinner
+2025-10-15,6.6,cafes/restaurants,card,Coffee to go
+2025-11-29,35.17,cafes/restaurants,cash,Cafe with friends
+2025-04-05,45.74,cafes/restaurants,card,Cafe with friends
+2025-05-13,5.86,cafes/restaurants,card,Coffee to go
+2025-08-13,7.64,cafes/restaurants,card,Coffee to go
+2025-12-16,16.16,cafes/restaurants,card,Food delivery (Wolt)
+2025-03-20,11.98,groceries,card,Local bakery
+2025-09-20,13.83,transport,card,Taxi (Bolt)
+2025-06-22,47.08,cafes/restaurants,card,Cafe with friends
+2025-01-24,13.04,groceries,card,Bazarstore
+2025-02-01,11.46,transport,card,Taxi (Bolt)
+2025-12-30,1.2,transport,card,Metro round trip (BakuCard)
+2025-01-12,9.99,entertainment,card,Streaming subscription
+2025-09-05,6.5,utilities,card,Water bill
+2025-09-21,32.16,groceries,card,Bravo supermarket
+2025-03-23,11.31,transport,card,Taxi (Bolt)
+2025-03-06,34.43,cafes/restaurants,card,Food delivery (Wolt)
+2025-06-15,13.44,transport,card,Taxi (Bolt)
+2025-08-28,1.2,transport,card ,Metro round trip (BakuCard)
+2025-06-07,29.42,groceries,card,Araz market
+2025-04-28,6.54,cafes/restaurants,card,Coffee to go
+2025-01-26,7.28,transport,card,Taxi (Bolt)
+2025-01-28,7.78,cafes/restaurants,cash,Coffee to go
+2025-05-28,1.2,transport,card,Metro round trip (BakuCard)
+2025-01-28,13.29,groceries,card,Green market
+2025-12-16,7.73,cafes/restaurants,cash,Coffee to go
+2025-06-28,28.02,cafe,card,Restaurant dinner
+2025-09-18,13.88,transport,card,Taxi (Bolt)
+2025-08-05,6.5,utilities,card,Water bill
+2025-02-05,12.24,groceries,card,Bravo supermarket
+2025-06-03,9.07,cafes/restaurants,card,Coffee to go
+2025-12-04,13.42,groceries,cash,Local bakery
+2025-04-23,1.2,transport,card,Metro round trip (BakuCard)
+2025-05-24,52.25,cafes/restaurants,card,Food delivery (Wolt)
+2025-01-02,28.27,cafes/restaurants,card,Food delivery (Wolt)
+2025-04-07,1.2,transport,card,Metro round trip (BakuCard)
+2025-05-12,5.99,entertainment,card ,Music subscription
+2025-11-05,16.96,groceries,cash,Bravo supermarket
+2025-10-05,12.41,transport,card,Taxi (Bolt)
+2025-02-03,7.34,cafes/restaurants,cash,Coffee to go
+2025-02-02,32.3,groceries,cash,Bravo supermarket
+2025-05-18,25.67,Groceries,card,Araz market
+2025-10-03,1.2,transport,card,Metro round trip (BakuCard)
+2025-04-09,1.2,transport,card,Metro round trip (BakuCard)
+2025-06-26,29.4,health,card,Pharmacy
+2025-06-26,,groceries,card,Local bakery
+2025-01-20,9.57,cafes/restaurants,card,Coffee to go
+2025-03-30,22.95,groceries,card,Araz market
+2025-10-30,10.51,transport,card,Taxi (Bolt)
+2025-03-25,1.2,transport,card,Metro round trip (BakuCard)
+2025-07-12,48.46,cafes/restaurants,Card,Cafe with friends
+2025-03-17,7.09,grocery,cash,Local bakery
+2025-06-04,1.2,transport,card,Metro round trip (BakuCard)
+2025-02-16,6.68,transport,card,Taxi (Bolt)
+2025-12-09,27.4,other,card,Haircut
+2025-06-06,5.81,restaurants,card,Coffee to go
+2025-08-05,9.22,cafes/restaurants,cash,Coffee to go
+2025-02-08,35.14,cafes/restaurants,card,Cafe with friends
+2025-08-22,14.7,groceries,cash,Araz market
+2025-08-05,18.76,education,cash,Stationery
+2025-03-20,1.2,transport,card,Metro round trip (BakuCard)
+2025-12-23,11.58,groceries,cash,Local bakery
+2025-03-31,1.2,transport,card,Metro round trip (BakuCard)
+2025-04-07,7.57,cafes/restaurants,cash,Coffee to go
+2025-01-03,1.2,transport,card,Metro round trip (BakuCard)
+2025-09-12,9.96,groceries,card,
+2025-04-04,6.86,cafes/restaurants,card,Coffee to go
+2025-03-05,6.5,utilities,card,Water bill
+2025-09-08,6.38,groceries,card,Bazarstore
+2025-04-30,1.2,transport,card,Metro round trip (BakuCard)
+2025-01-27,7.87,cafes/restaurants,cash,Coffee to go
+2025-05-06,16.09,groceries,card,Green market
+2025-07-07,10.66,Transport,card,Taxi (Bolt)
+2025-11-17,127.23,clothing,card,LC Waikiki
+2025-09-12,19.95,education,card,Books
+2025-07-24,6.67,cafes/restaurants,card,Coffee to go
+2025-07-21,6.88,cafes/restaurants,cash,Coffee to go
+2025-03-17,1.2,transport,card,Metro round trip (BakuCard)
+2025-05-31,13.47,transport,card,Taxi (Bolt)
+2025-03-09,9.55,groceries,card,Bazarstore
+2025-07-30,14.63,groceries,card,Bazarstore
+2025-10-23,1.2,transport,card,Metro round trip (BakuCard)
+2025-02-15,17.92,other,card,Household items
+2025-08-11,1.2,transport,card,Metro round trip (BakuCard)
+2025-11-15,12.23,groceries,card,Green market
+2025-07-19,19.52,groceries,cash,Bravo supermarket
+2025-03-13,1.2,transport,card,Metro round trip (BakuCard)
+2025-12-06,26.8,entertainment,cash,Boulevard rides
+2025-08-05,10.01,groceries,card,Bravo supermarket
+2025-06-22,48.86,Entertainment ,cash,Boulevard rides
+2025-11-23,29.71,entertainment,cash,Bowling
+2025-02-27,1.2,transport,card,Metro round trip (BakuCard)
+2025-12-23,12.16,transport,card,Taxi (Bolt)
+2025-08-26,26.06,other,card,Cash withdrawal fee
+2025-02-12,13.04,groceries,cash,Araz market
+2025-07-25,1.2,transport,card,Metro round trip (BakuCard)
+2025-07-10,1.2,transport,card,Metro round trip (BakuCard)
+2025-06-18,1.2,transport,card,Metro round trip (BakuCard)
+2025-07-20,19.29,,cash,Pharmacy
+2025-01-03,30.94,utilities,card,Azerishiq bill
+2025-10-12,29.34,groceries,card,Araz market
+2025-02-19,1.2,transport,card,Metro round trip (BakuCard)
+2025-09-01,5.57,other,card,Haircut
+2025-09-24,13.14,transport,card,Taxi (Bolt)
+2025-04-25,1.2,transport,card,Metro round trip (BakuCard)
+2025-06-20,1.2,transport,card,Metro round trip (BakuCard)
+2025-08-24,9.56,transport,card,Taxi (Bolt)
+2025-03-12,16.05,groceries,cash,Local bakery
+2025-04-13,10.48,transport,card,Taxi (Bolt)
+2025-08-27,1.2,transport,card,Metro round trip (BakuCard)
+2025-05-29,1.2,transport,card,Metro round trip (BakuCard)
+2025-06-10,8.17,cafes/restaurants,card,Coffee to go
+2025-11-28,6.56,groceries,card,Araz market
+2025-09-28,11.82,transport,card,Taxi (Bolt)
+2025-11-16,24.99,groceries,card,Bazarstore
+2025-07-18,1.2,transport,card,Metro round trip (BakuCard)
+2025-08-23,32.37,other,card,Cash withdrawal fee
+2025-09-28,31.42,groceries,card,Green market
+2025-06-19,13.7,groceries,card,Green market
+2025-12-03,51.15,utilities,card,Azerigas bill
+2025-12-30,11.16,transport,card,Taxi (Bolt)
+2025-12-23,1.2,transport,card,Metro round trip (BakuCard)
+2025-08-24,50.15,cafes/restaurants,cash,Restaurant dinner
+2025-07-11,73.86,clothing,card,Online order (Trendyol)
+2025-08-08,9.14,groceries,card,Bazarstore
+2025-12-17,6.3,cafes/restaurants,cash,Coffee to go
+2025-05-23,7.25,cafes/restaurants,cash,Coffee to go
+2025-08-31,13.29,transport,card,Taxi (Bolt)
+2025-10-20,5.99,groceries,cash,Bravo supermarket
+2025-10-03,24.66,utilities,card,Azerigas bill
+2025-02-22,28.93,groceries,cash,
+2025-03-13,10.9,transport,card,Taxi (Bolt)
+2025-06-24,6.98,cafes/restaurants,card,Coffee to go
+2025-10-28,9.54,cafes/restaurants,cash,Coffee to go
+2025-03-09,11.69,transport,card,Taxi (Bolt)
+2025-11-11,12.91,transport,card,Taxi (Bolt)
+2025-01-27,9.72,groceries,card,Bazarstore
+2025-02-17,13.56,groceries,cash,Bazarstore
+2025-06-21,48.85,cafes/restaurants,cash,Cafe with friends
+2025-06-21,6.0,groceries,card,Local bakery
+2025-02-12,9.99,entertainment,card,Streaming subscription
+2025-09-30,1.2,transport,card,Metro round trip (BakuCard)
+2025-05-12,23.59,cafes/restaurants,card,Food delivery (Wolt)
+2025-12-05,1.2,transport,card,Metro round trip (BakuCard)
+2025-06-12,1.2,transport,card,Metro round trip (BakuCard)
+2025-09-08,8.2,cafes/restaurants,cash,Coffee to go
+2025-06-12,9.99,entertainment,card,Streaming subscription
+2025-08-18,1.2,transport,Card,Metro round trip (BakuCard)
+2025-11-20,7.28,cafes/restaurants,card,Coffee to go
+2025-11-07,25.0,mobile/internet,card,Home internet
+2025-01-01,60.0,health,card,Gym membership
+2025-04-27,24.57,groceries,card,Bazarstore
+2025-11-15,9.57,transport,card,Taxi (Bolt)
+2025-06-02,6.71,cafes/restaurants,card,Coffee to go
+2025-08-15,1.2,transport,card,Metro round trip (BakuCard)
+2025-09-29,20.72,groceries,card,Araz market
+2025-02-26,6.76,groceries,card,Araz market
+2025-05-26,13.93,groceries,cash,Bravo supermarket
+2025-02-10,1.2,transport,card,Metro round trip (BakuCard)
+2025-11-27,10.73,groceries,card,Araz market
+2025-06-21,13.0,transport,card,Taxi (Bolt)
+2025-01-31,1.2,transport,card,Metro round trip (BakuCard)
+2025-12-24,1.2,transport,card,Metro round trip (BakuCard)
+2025-03-01,60.0,health,card,Gym membership
+2025-07-12,9.99,entertainment,card,Streaming subscription
+2025-10-14,9.64,cafes/restaurants,card,Coffee to go
+2025-03-20,19.83,cafes/restaurants,card,Food delivery (Wolt)
+2025-01-22,8.93,cafes/restaurants,card,Coffee to go
+2025-02-11,8.35,Transport,card,Taxi (Bolt)
+2025-04-04,14.16,groceries,card,Local bakery
+2025-07-28,7.44,groceries,cash,Bravo supermarket
+2025-04-12,15.14,health,CASH,Pharmacy
+2025-10-20,1.2,transport,card,Metro round trip (BakuCard)
+2025-06-10,12.22,groceries,card,Green market
+2025-07-14,14.94,groceries,cash,Bazarstore
+2025-09-21,8.36,transport,card,Taxi (Bolt)
+2025-06-08,21.95,entertainment,card,Boulevard rides
+2025-04-17,1.2,transport,card,Metro round trip (BakuCard)
+2025-10-19,30.97,groceries,card,Bravo supermarket
+2025-02-23,45.91,cafes/restaurants,card,Restaurant dinner
+2025-01-10,7.11,transport,card,Taxi (Bolt)
+2025-06-16,1.2,transport,card,Metro round trip (BakuCard)
+2025-03-03,8.73,cafes/restaurants,card,Coffee to go
+2025-08-15,7.27,cafes/restaurants,cash,Coffee to go
+2025-02-25,11.95,groceries,card,Bravo supermarket
+2025-12-03,33.0,utilities,card,Azerishiq bill
+2025-02-26,1.2,transport,card,Metro round trip (BakuCard)
+2025-06-17,11.38,groceries,card,Araz market
+2025-11-12,9.99,entertainment,card,Streaming subscription
+2025-07-27,27.36,groceries,card,Local bakery
+2025-06-06,67.79,clothing,card,Online order (Trendyol)
+2025-01-24,5.66,cafes/restaurants,card,Coffee to go
+2025-10-09,1.2,transport,card,Metro round trip (BakuCard)
+2025-03-15,25.98,groceries,cash,Green market
+2025-03-10,10.49,groceries,card,Green market
+2025-09-29,9.18,cafes/restaurants,card,Coffee to go
+2025-02-11,12.93,health,card,Pharmacy
+2025-08-04,1.2,transport,card,Metro round trip (BakuCard)
+2025-09-27,5.82,health,cash,Pharmacy
+2025-03-02,16.81,groceries,card,Local bakery
+2025-01-13,6.34,cafes/restaurants,card,Coffee to go
+2025-02-05,6.5,,card,Water bill
+2025-10-13,13.91,groceries,card,Local bakery
+2025-07-03,17.42,groceries,card,Green market
+2025-07-10,15.0,internet,card,Mobile plan
+2025-12-21,32.75,entertainment,cash,Bowling
+2025-12-22,9.83,groceries,card,Araz market
+2025-06-04,6.31,cafes/restaurants,card,Coffee to go
+2025-06-01,34.11,groceries,cash,Bazarstore
+2025-01-09,9.06,cafes/restaurants,cash,Coffee to go
+2025-07-12,5.99,entertainment,card,Music subscription
+2025-07-18,5.9,cafes/restaurants,card,Coffee to go
+2025-08-08,1.2,transport,card,Metro round trip (BakuCard)
+2025-11-30,31.14,cafes/restaurants,card,Cafe with friends
+2025-04-29,9.45,groceries,card,Local bakery
+2025-09-01,60.0,health,card,Gym membership
+2025-11-08,13.68,transport,card,Taxi (Bolt)
+2025-05-03,20.74,transport,card,Taxi (Bolt)
+2025-05-27,1.2,transport,card,Metro round trip (BakuCard)
+2025-03-24,7.17,cafes/restaurants,card,Coffee to go
+2025-12-26,7.44,cafes/restaurants,card,Coffee to go
+2025-12-12,6.62,cafes/restaurants,card,Coffee to go
+2025-05-25,34.61,groceries,card,Local bakery
+2025-05-09,1.2,transport,card,Metro round trip (BakuCard)
+2025-02-27,6.33,groceries,card,Araz market
+2025-01-07,7.67,Cafes/Restaurants,cash,Coffee to go
+2025-09-04,10.28,groceries,card,Bravo supermarket
+2025-12-05,8.5,transport,CASH,Taxi (Bolt)
+2025-07-11,5.34,cafes/restaurants,card,Coffee to go
+2025-01-20,1.2,transport,card,Metro round trip (BakuCard)
+2025-03-26,19.76,other,cash,Haircut
+2025-12-12,9.99,Entertainment ,card,Streaming subscription
+2025-03-28,8.07,cafes/restaurants,card,Coffee to go
+2025-09-01,19.82,groceries,card,Local bakery
+2025-04-29,7.03,cafes/restaurants,card,Coffee to go
+2025-09-11,8.08,cafe,card,Coffee to go
+2025-08-26,12.53,transport,card,Taxi (Bolt)
+2025-12-03,32.2,health,card,Pharmacy
+2025-06-26,12.0,,card,Taxi (Bolt)
+2025-09-09,5.55,cafes/restaurants,cash,Coffee to go
+2025-09-15,21.62,other,cash,Household items
+2025-05-28,9.19,groceries,cash,Bravo supermarket
+2025-05-07,1.2,transport,card,Metro round trip (BakuCard)
+2025-11-13,27.04,other,cash,Cash withdrawal fee
+2025-10-05,6.5,utilities,card,Water bill
+2025-05-01,1.2,transport,card,Metro round trip (BakuCard)
+2025-05-14,9.29,groceries,card,Green market
+2025-01-25,35.89,groceries,card,Bazarstore
+2025-12-10,7.83,cafes/restaurants,card,Coffee to go
+2025-06-10,1.2,transport,card,Metro round trip (BakuCard)
+2025-08-21,1.2,transport,card ,Metro round trip (BakuCard)
+2025-07-19,24.48,entertainment,card,Concert ticket
+2025-02-07,25.0,internet,card,Home internet
+2025-05-15,16.69,cafes/restaurants,card,Food delivery (Wolt)
+2025-07-13,20.65,cafes/restaurants,cash,Restaurant dinner
+2025-07-15,13.64,groceries,card,Green market
+2025-01-30,30.86,cafes/restaurants,card,Food delivery (Wolt)
+2025-12-20,34.33,groceries,cash,Bazarstore
+2025-06-10,15.0,mobile/internet,card,Mobile plan
+2025-09-08,11.82,transport,card,
+2025-09-10,8.79,groceries,cash,Local bakery
+2025-09-09,33.13,cafes/restaurants,card,Food delivery (Wolt)
+2025-01-05,6.5,utilities,,Water bill
+2025-05-09,7.0,transport,card,Taxi (Bolt)
+2025-08-24,26.38,groceries,cash,Local bakery
+2025-12-14,,cafes/restaurants,card,Food delivery (Wolt)
+2025-01-14,11.86,groceries,,Bravo supermarket
+2025-02-24,8.84,cafes/restaurants,card,Coffee to go
+2025-05-15,1.2,transport,card,Metro round trip (BakuCard)
+2025-07-06,34.37,groceries,card,Bravo supermarket
+2025-11-07,74.45,clothing,,Online order (Trendyol)
+2025-08-23,31.35,cafes/restaurants,card,Restaurant dinner
+2025-05-18,12.28,transport,card,Taxi (Bolt)
+2025-06-25,7.99,cafes/restaurants,card,Coffee to go
+2025-12-11,1.2,transport,card,Metro round trip (BakuCard)
+2025-11-05,6.5,utilities,card,Water bill
+2025-10-12,9.99,entertainment,card,Streaming subscription
+2025-09-10,1.2,transport,card,Metro round trip (BakuCard)
+2025-03-22,36.46,cafes/restaurants,card,Cafe with friends
+2025-04-16,1.2,transport,card,Metro round trip (BakuCard)
+2025-01-07,25.0,internet,card,Home internet
+2025-09-16,1.2,transport,card,Metro round trip (BakuCard)
+2025-04-12,5.99,entertainment,card,Music subscription
+2025-11-10,1.2,transport,card,Metro round trip (BakuCard)
+2025-11-17,1.2,transport,card,Metro round trip (BakuCard)
+2025-08-18,13.41,groceries,card,Araz market
+2025-03-12,5.99,entertainment,card,Music subscription
+2025-02-27,112.93,clothing,card,Shoes store
+2025-02-03,49.08,utilities,card,Azerigas bill
+2025-06-17,20.39,cafes/restaurants,card,Food delivery (Wolt)
+2025-01-09,7.37,Groceries,cash,Araz market
+2025-04-25,16.64,groceries,card,Araz market
+2025-08-17,23.69,entertainment,cash,Concert ticket
+2025-12-08,11.41,groceries,card,Bazarstore
+2025-07-17,1.2,transport,card,Metro round trip (BakuCard)
+2025-10-17,11.26,groceries,card,Bazarstore
+2025-04-18,10.18,cafes/restaurants,card,Coffee to go
+2025-05-20,1.2,transport,card,Metro round trip (BakuCard)
+2025-08-16,25.9,cafes/restaurants,cash,Food delivery (Wolt)
+2025-03-11,12.36,groceries,cash,Green market
+2025-03-06,9.21,cafes/restaurants,cash,Coffee to go
+2025-09-17,1.2,transport,card,Metro round trip (BakuCard)
+2025-02-01,27.93,groceries,card,Bravo supermarket
+2025-09-29,1.2,,card,Metro round trip (BakuCard)
+2025-01-22,1.2,transport,card,Metro round trip (BakuCard)
+2025-12-04,16.06,health,card,Pharmacy
+2025-03-31,11.96,groceries,card,Bazarstore
+2025-01-29,11.56,groceries,cash,Local bakery
+2025-05-21,11.76,transport,card,Taxi (Bolt)
+2025-08-20,1.2,transport,card,Metro round trip (BakuCard)
+2025-02-18,4.6,cafes/restaurants,card,Coffee to go
+2025-01-25,46.28,cafes/restaurants,card,Food delivery (Wolt)
+2025-10-29,1.2,transport,card,Metro round trip (BakuCard)
+2025-07-07,1.2,transport,card,Metro round trip (BakuCard)
+2025-05-25,22.49,cafes/restaurants,card,Cafe with friends
+2025-03-02,32.49,entertainment,cash,
+2025-03-26,21.02,health,card,Pharmacy
+2025-03-16,27.87,groceries,cash,Local bakery
+2025-06-05,1.2,Transport,card,Metro round trip (BakuCard)
+2025-12-23,8.45,cafes/restaurants,card,Coffee to go
+2025-06-30,1.2,transport,card,Metro round trip (BakuCard)
+2025-02-08,31.14,groceries,card,Bazarstore
+2025-11-01,7.93,transport,card,Taxi (Bolt)
+2025-11-29,14.17,transport,card,Taxi (Bolt)
+2025-06-14,66.13,cafes/restaurants,cash,Restaurant dinner
+2025-07-26,28.87,entertainment,cash,Bowling
+2025-08-17,34.91,groceries,card,Green market
+2025-10-16,12.94,groceries,cash,
+2025-10-27,1.2,transport,card,Metro round trip (BakuCard)
+2025-02-10,12.81,transport,card,Taxi (Bolt)
+2025-02-07,1.2,transport,card,Metro round trip (BakuCard)
+2025-06-02,1.2,transport,card,Metro round trip (BakuCard)
+2025-10-12,14.28,transport,card,
+2025-01-19,36.13,groceries,cash,
+2025-07-14,1.2,transport,card,Metro round trip (BakuCard)
+2025-10-05,13.88,education,cash,Books
+2025-08-03,22.47,groceries,card,Bravo supermarket
+2025-09-17,9.72,groceries,cash,Local bakery
+2025-09-22,1.2,transport,card,Metro round trip (BakuCard)
+2025-02-04,13.15,groceries,card,Local bakery
+2025-07-27,20.65,cafes/restaurants,cash,Restaurant dinner
+2025-04-30,6.45,groceries,card,Local bakery
+2025-03-26,11.05,groceries,card,Araz market
+2025-08-03,22.1,utilities,card,Azerishiq bill
+2025-01-15,8.01,cafes/restaurants,cash,Coffee to go
+2025-04-23,11.33,groceries,card,Bazarstore
+2025-03-04,7.76,,card,Coffee to go
+2025-02-03,1.2,transport,card,
+2025-01-02,6.47,cafes/restaurants,card,Coffee to go
+2025-12-07,25.0,mobile/internet,card,Home internet
+2025-10-12,5.99,Entertainment ,Card,Music subscription
+2025-10-31,11.37,transport,card,Taxi (Bolt)
+2025-03-24,6.91,transport,card,Taxi (Bolt)
+2025-11-06,1.2,transport,card,Metro round trip (BakuCard)
+2025-05-24,5.95,education,cash,Books
+2025-12-02,14.55,groceries,cash,Local bakery
+2025-09-02,8.24,groceries,cash,Green market
+2025-11-09,39.59,other,cash,Haircut
+2025-04-05,19.31,groceries,card,Green market
+2025-04-19,18.34,groceries,card,Bravo supermarket
+2025-09-06,33.05,cafes/restaurants,cash,Food delivery (Wolt)
+2025-04-08,8.51,cafes/restaurants,cash,Coffee to go
+2025-02-17,1.2,transport,card,Metro round trip (BakuCard)
+2025-02-10,8.89,groceries,cash,Bravo supermarket
+2025-11-19,1.2,transport,card,Metro round trip (BakuCard)
+2025-07-05,6.5,utilities,card,Water bill
+2025-08-14,16.93,groceries,cash,Local bakery
+2025-08-04,31.78,other,cash,Cash withdrawal fee
+2025-01-16,32.26,health,card,Pharmacy
+2025-08-22,8.76,cafes/restaurants,card,Coffee to go
+2025-04-24,1.2,Transport,card,Metro round trip (BakuCard)
+2025-12-21,33.54,cafes/restaurants,card,Restaurant dinner
+2025-02-14,1.2,transport,card,Metro round trip (BakuCard)
+2025-06-01,32.69,cafes/restaurants,cash,Food delivery (Wolt)
+2025-08-02,43.71,other,card,Gift
+2025-05-10,12.79,groceries,cash,Araz market
+2025-09-15,9.28,transport,card,Taxi (Bolt)
+2025-04-11,1.2,transport,card,Metro round trip (BakuCard)
+2025-01-08,10.66,groceries,cash,Bazarstore
+2025-08-10,15.0,mobile/internet,card,Mobile plan
+2025-01-12,50.48,groceries,cash,Bravo supermarket
+2025-11-20,20.13,other,card,Haircut
+2025-11-27,1.2,transport,card,Metro round trip (BakuCard)
+2025-05-12,8.67,transport,card,Taxi (Bolt)
+2025-06-23,1.2,transport,card,Metro round trip (BakuCard)
+2025-09-01,1.2,transport,card,Metro round trip (BakuCard)
+2025-12-19,1.2,transport,card,Metro round trip (BakuCard)
+2025-09-12,76.39,health,card,Doctor visit
+2025-01-12,40.66,entertainment,cash,Bowling
+2025-02-26,19.5,health,cash,Pharmacy
+2025-03-18,11.12,health,card,Pharmacy
+2025-12-01,1.2,transport,card,Metro round trip (BakuCard)
+2025-10-04,32.04,groceries,card,Bravo supermarket
+2025-11-07,5.82,groceries,card,Local bakery
+2025-06-06,1.2,transportation,card,Metro round trip (BakuCard)
+2025-02-19,14.03,groceries,card,Bazarstore
+2025-07-28,6.37,cafes/restaurants,cash,Coffee to go
+2025-08-04,8.01,transport,card,Taxi (Bolt)
+2025-04-01,60.0,health,card,Gym membership
+2025-07-23,1.2,transport,card,Metro round trip (BakuCard)
+2025-08-10,39.24,groceries,card,Green market
+2025-09-07,14.96,other,card ,Cash withdrawal fee
+2025-07-03,1.2,transport,card,Metro round trip (BakuCard)
+2025-12-21,32.68,groceries,cash,Bravo supermarket
+2025-08-25,13.17,groceries,card,Araz market
+2025-01-07,8.16,transport,card,Taxi (Bolt)
+2025-02-10,9.25,cafes/restaurants,cash,Coffee to go
+2025-04-11,5.25,cafes/restaurants,card,Coffee to go
+2025-03-22,14.43,groceries,card,Local bakery
+2025-09-28,58.32,cafes/restaurants,cash,Food delivery (Wolt)
+2025-12-30,3.77,cafes/restaurants,card,Coffee to go
+2025-03-03,25.17,utilities,card,Azerishiq bill
+2025-02-07,12.02,groceries,card,Green market
+2025-12-24,13.93,groceries,cash,Bazarstore
+2025-09-12,5.99,entertainment,card,Music subscription
+2025-07-15,12.95,transport,CASH,Taxi (Bolt)
+2025-02-28,1.2,transport,card,Metro round trip (BakuCard)
+2025-04-04,1.2,transport,,Metro round trip (BakuCard)
+2025-11-08,63.81,clothing,card,Zara
+2025-10-21,23.34,cafes/restaurants,card,Food delivery (Wolt)
+2025-10-26,37.45,cafes/restaurants,card,Cafe with friends
+2025-10-10,15.0,internet,card,Mobile plan
+2025-11-17,13.39,groceries,cash,Green market
+2025-10-01,13.15,groceries,card,Bazarstore
+2025-06-16,6.3,cafes/restaurants,card,Coffee to go
+2025-04-30,29.17,cafes/restaurants,card,Food delivery (Wolt)
+2025-01-15,,transport,card,Metro round trip (BakuCard)
+2025-06-03,12.11,utilities,card,Azerigas bill
+2025-02-20,1.2,transport,card,Metro round trip (BakuCard)
+2025-11-03,1.2,transport,card,Metro round trip (BakuCard)
+2025-02-25,7.25,cafes/restaurants,card,Coffee to go
+2025-01-07,1.2,transport,card,Metro round trip (BakuCard)
+2025-06-14,13.81,transport,card,Taxi (Bolt)
+2025-01-16,1.2,transport,card,Metro round trip (BakuCard)
+2025-03-03,1.2,transport,card,Metro round trip (BakuCard)
+2025-06-26,1.2,transport,card,Metro round trip (BakuCard)
+2025-06-16,19.04,groceries,card,Araz market
+2025-10-08,1.2,transport,card,Metro round trip (BakuCard)
+2025-10-10,1.2,transport,card,Metro round trip (BakuCard)
+2025-06-03,88.41,clothing,card,Zara
+2025-03-30,37.15,cafes/restaurants,cash,Cafe with friends
+2025-10-23,7.92,transport,card,Taxi (Bolt)
+2025-11-22,26.63,,card,Green market
+2025-09-27,20.18,education,card,Stationery
+2025-03-12,5.24,cafes/restaurants,card,Coffee to go
+2025-01-10,13.52,groceries,card,Green market
+2025-11-18,8.08,groceries,card,Green market
+2025-12-20,37.16,cafes/restaurants,card,Food delivery (Wolt)
+2025-05-22,10.95,transport,card,Taxi (Bolt)
+2025-12-26,1.2,transport,card,Metro round trip (BakuCard)
+2025-04-28,1.2,transport,card,Metro round trip (BakuCard)
+2025-03-13,9.48,cafes/restaurants,card,Coffee to go
+2025-01-12,33.85,cafes/restaurants,card,Cafe with friends
+2025-08-05,18.07,cafes/restaurants,card,Food delivery (Wolt)
+2025-08-30,31.8,groceries,card,Green market
+2025-10-20,7.88,cafe,card,Coffee to go
+2025-05-01,11.58,groceries,cash,Local bakery
+2025-06-01,12.91,transport,card,Taxi (Bolt)
+2025-12-31,7.99,cafes/restaurants,card,Coffee to go
+2025-08-10,40.24,cafes/restaurants,cash,Cafe with friends
+2025-01-11,9.23,health,card,Pharmacy
+2025-10-17,1.2,transport,card,Metro round trip (BakuCard)
+2025-10-28,9.84,groceries,card,Bazarstore
+2025-03-04,1.2,transport,card,Metro round trip (BakuCard)
+2025-12-06,29.62,groceries,card,Bravo supermarket
+2025-12-08,8.47,,cash,Coffee to go
+2025-06-11,1.2,transport,card,Metro round trip (BakuCard)
+2025-10-08,11.37,groceries,card,Bravo supermarket
+2025-09-08,6.38,groceries,card,Bazarstore
+2025-12-02,1.2,transport,Card,Metro round trip (BakuCard)
+2025-09-12,1.2,transport,card,Metro round trip (BakuCard)
+2025-07-07,25.0,internet,card,Home internet
+2025-02-21,10.8,groceries,cash,Local bakery
+2025-08-08,8.72,transport,card,Taxi (Bolt)
+2025-12-14,5.52,groceries,cash,Local bakery
+2025-02-21,6.77,transport,,Taxi (Bolt)
+2025-09-19,11.62,cafes/restaurants,card,Food delivery (Wolt)
+2025-08-16,10.54,transport,card,Taxi (Bolt)
+2025-10-16,8.88,cafes/restaurants,cash,Coffee to go
+2025-02-18,1.2,transport,card,Metro round trip (BakuCard)
+2025-10-08,13.31,education,card,Printing & copies
+2025-10-15,1.2,transport,card,Metro round trip (BakuCard)
+2025-11-07,8.18,cafes/restaurants,cash,Coffee to go
+2025-02-06,10.97,groceries,card,Araz market
+2025-03-13,11.19,groceries,card,Araz market
+2025-10-11,22.92,groceries,card,Local bakery
+2025-09-30,14.75,groceries,cash,Green market
+2025-02-03,7.92,transport,card,Taxi (Bolt)
+2025-05-17,17.74,groceries,card,Local bakery
+2025-05-16,1.2,transport,card,Metro round trip (BakuCard)
+2025-11-05,1.2,transport,card,Metro round trip (BakuCard)
+2025-07-09,1.2,transport,card,Metro round trip (BakuCard)
+2025-11-17,27.23,cafes/restaurants,card,Food delivery (Wolt)
+2025-08-06,7.6,groceries,card,Green market
+2025-02-08,6.06,education,cash,Books
+2025-01-18,30.52,groceries,cash,Bravo supermarket
+2025-02-17,23.15,health,cash,Pharmacy
+2025-05-12,9.99,entertainment,card,Streaming subscription
+2025-06-18,12.04,groceries,card,Bazarstore
+2025-03-07,1.2,transport,card,Metro round trip (BakuCard)
+2025-12-15,1.2,transport,card,Metro round trip (BakuCard)
+2025-08-03,45.8,cafes/restaurants,card,Cafe with friends
+2025-12-04,9.46,transport,card,Taxi (Bolt)
+2025-11-10,15.0,Mobile/Internet,card ,
+2025-01-03,13.28,groceries,card,Local bakery
+2025-02-20,58.93,clothing,card,Online order (Trendyol)
+2025-01-12,12.8,transport,card,Taxi (Bolt)
+2025-05-26,8.73,cafes/restaurants,card,Coffee to go
+2025-08-02,44.76,Cafes/Restaurants,card,Food delivery (Wolt)
+2025-03-21,1.2,transport,card ,Metro round trip (BakuCard)
+2025-04-05,6.5,utilities,card,Water bill
+2025-11-04,11.66,groceries,cash,Bravo supermarket
+2025-10-09,9.16,cafes/restaurants,card,Coffee to go
+2025-07-03,6.81,cafes/restaurants,card,Coffee to go
+2025-07-22,1.2,transport,card,Metro round trip (BakuCard)
+2025-10-20,7.88,cafe,card,Coffee to go
+2025-10-23,9.12,cafes/restaurants,card,Coffee to go
+2025-10-21,1.2,transport,card,Metro round trip (BakuCard)
+2025-03-24,1.2,transport,card,Metro round trip (BakuCard)
+2025-07-17,9.12,groceries,cash,Bazarstore
+2025-04-03,9.98,groceries,card,Bravo supermarket
+2025-05-14,6.57,Cafes/Restaurants,cash,Coffee to go
+2025-02-17,19.32,cafes/restaurants,card,Food delivery (Wolt)
+2025-11-20,1.2,transport,card,Metro round trip (BakuCard)
+2025-09-06,36.2,Entertainment ,card,Concert ticket
+2025-07-29,1.2,transport,card,Metro round trip (BakuCard)
+2025-01-18,32.28,Entertainment ,cash,Cinema
+2025-12-29,9.02,groceries,card,Green market
+2025-06-27,11.34,groceries,card,Green market
+2025-11-21,16.93,groceries,cash,Bazarstore
+2025-06-06,15.38,groceries,card,Bravo supermarket
+2025-09-19,7.37,transport,card,Taxi (Bolt)
+2025-08-17,33.79,cafes/restaurants,cash,Cafe with friends
+2025-11-30,11.85,transport,card,Taxi (Bolt)
+2025-02-16,7.52,health,card,Pharmacy
+2025-02-16,32.22,cafes/restaurants,card,Restaurant dinner
+2025-10-24,1.2,transport,card,Metro round trip (BakuCard)
+2025-04-20,36.56,cafes/restaurants,card,Cafe with friends
+2025-11-02,13.76,transport,card,Taxi (Bolt)
+2025-12-11,6.67,Cafes/Restaurants,cash,Coffee to go
+2025-08-03,32.99,entertainment,cash,Bowling
+2025-09-03,7.91,cafes/restaurants,card,Coffee to go
+2025-04-22,1.2,transport,card,Metro round trip (BakuCard)
+2025-05-31,32.47,groceries,card,Bazarstore
+2025-04-12,42.28,cafes/restaurants,card,Cafe with friends
+2025-03-02,8.09,transport,card,Taxi (Bolt)
+2025-02-10,15.0,mobile/internet,card,Mobile plan
+2025-12-05,8.56,cafes/restaurants,card,Coffee to go
+2025-07-16,1.2,transport,card,Metro round trip (BakuCard)
+2025-02-15,,groceries,card,Green market
+2025-08-30,30.86,entertainment,cash,Cinema
+2025-12-28,46.01,Entertainment ,card,
+2025-10-18,11.04,transport,card,Taxi (Bolt)
+2025-03-05,12.96,groceries,cash,Araz market
+2025-07-16,7.6,cafes/restaurants,cash,Coffee to go
+2025-10-10,6.91,cafes/restaurants,cash,Coffee to go
+2025-09-25,6.52,cafes/restaurants,cash,Coffee to go
+2025-03-29,26.93,groceries,cash,Araz market
+2025-04-02,1.2,transport,card,Metro round trip (BakuCard)
+2025-09-03,16.02,groceries,card,Green market
+2025-05-10,42.1,cafes/restaurants,cash,Food delivery (Wolt)
+2025-02-09,22.74,education,cash,Printing & copies
+2025-03-01,13.02,transport,card,Taxi (Bolt)
+2025-03-06,1.2,transport,card,Metro round trip (BakuCard)
+2025-05-22,29.26,cafes/restaurants,card,Food delivery (Wolt)
+2025-09-25,1.2,transport,card,Metro round trip (BakuCard)
+2025-03-19,8.43,groceries,CASH,Local bakery
+2025-05-15,12.25,groceries,card,Local bakery
+2025-11-15,43.41,cafes/restaurants,cash,Restaurant dinner
+2025-11-11,1.2,transport,card,Metro round trip (BakuCard)
+2025-12-17,1.2,transport,card,Metro round trip (BakuCard)
+2025-11-12,1.2,transport,card,Metro round trip (BakuCard)
+2025-01-17,1.2,transport,card,Metro round trip (BakuCard)
+2025-02-11,3.62,groceries,card,Bazarstore
+2025-07-28,1.2,transport,card,Metro round trip (BakuCard)
+2025-05-11,28.18,groceries,card,Local bakery
+2025-11-18,19.79,other,card,Haircut
+2025-11-14,12.28,groceries,card,Araz market
+2025-08-25,1.2,transport,card,Metro round trip (BakuCard)
+2025-10-01,60.0,health,card,Gym membership
+2025-10-16,8.88,cafes/restaurants,cash,Coffee to go
+2025-03-11,8.76,transport,card,Taxi (Bolt)
+2025-07-29,9.67,transport,card,Taxi (Bolt)
+2025-01-01,1.2,transport,card,Metro round trip (BakuCard)
+2025-11-06,6.52,cafes/restaurants,card,Coffee to go
+2025-08-14,1.2,transport,card,Metro round trip (BakuCard)
+2025-01-27,1.2,transport,card,Metro round trip (BakuCard)
+2025-11-02,30.75,cafes/restaurants,cash,Food delivery (Wolt)
+2025-07-22,8.04,cafes/restaurants,card,Coffee to go
+2025-12-03,1.2,transport,card,Metro round trip (BakuCard)
+2025-12-28,28.53,groceries,card,Local bakery
+2025-05-05,6.5,utilities,card,Water bill
+2025-05-14,1.2,transport,card,Metro round trip (BakuCard)
+2025-09-15,1.2,transport,card,Metro round trip (BakuCard)
+2025-06-13,8.24,,cash,Araz market
+2025-03-25,8.22,cafes/restaurants,cash,Coffee to go
+2025-11-29,90.47,clothing,card,LC Waikiki
+2025-05-24,14.19,transport,card,Taxi (Bolt)
+2025-06-09,1.2,transport,card,Metro round trip (BakuCard)
+2025-09-22,7.28,cafes/restaurants,card,Coffee to go
+2025-02-06,1.2,transport,,Metro round trip (BakuCard)
+2025-08-12,5.99,entertainment,card,Music subscription
+2025-03-14,1.2,transport,card,Metro round trip (BakuCard)
+2025-06-01,9.67,other,cash,Gift
+2025-07-16,15.39,groceries,cash,
+2025-08-05,9.25,health,cash,
+2025-05-01,60.0,health,card,Gym membership
+2025-09-21,35.18,cafes/restaurants,card,Food delivery (Wolt)
+2025-11-09,32.27,groceries,card,Local bakery
+2025-08-04,7.37,cafes/restaurants,cash,Coffee to go
+2025-12-06,17.08,transport,card,Taxi (Bolt)
+2025-03-14,39.45,other,cash,Gift
+2025-09-19,1.2,transport,card,Metro round trip (BakuCard)
+2025-11-19,9.23,groceries,card,Green market
+2025-08-07,1.2,transport,card,Metro round trip (BakuCard)
+2025-04-10,8.18,cafes/restaurants,cash,Coffee to go
+2025-08-01,9.69, groceries ,card,Local bakery
+2025-05-13,1.2,transport,card ,Metro round trip (BakuCard)
+2025-12-15,17.41,groceries,card,Bazarstore
+2025-08-17,19.08,transport,card,Taxi (Bolt)
+2025-04-25,7.45,cafes/restaurants,card,Coffee to go
+2025-03-22,12.42,health,card ,Pharmacy
+2025-08-28,8.6,transport,card,Taxi (Bolt)
+2025-11-08,43.47,cafes/restaurants,cash,Restaurant dinner
+2025-07-24,5.79,groceries,cash,Bazarstore
+2025-07-26,35.96,Groceries,card,Bravo supermarket
+2025-11-21,,cafes/restaurants,card,Coffee to go
+2025-03-30,11.65,transport,card,Taxi (Bolt)
+2025-05-01,6.32,cafes/restaurants,card,Coffee to go
+2025-05-03,102.32,clothing,card,Online order (Trendyol)
+2025-03-12,1.2,transport,card,Metro round trip (BakuCard)
+2025-12-27,23.71,cafes/restaurants,cash,Cafe with friends
+2025-11-28,1.2,transport,card,Metro round trip (BakuCard)
+2025-06-02,7.57,,cash,Araz market
+2025-04-22,13.61,groceries,cash,Green market
+2025-06-12,5.99,entertainment,card,Music subscription
+2025-07-29,16.06,groceries,card,Bazarstore
+2025-09-02,8.24,groceries,cash,Green market
+2025-12-26,11.8,transport,card,Taxi (Bolt)
+2025-09-12,9.99,entertainment,card,Streaming subscription
+2025-04-18,1.2,transport,card,Metro round trip (BakuCard)
+2025-06-28,32.47,other,card,Gift
+2025-07-21,8.61,groceries,cash,Bravo supermarket
+2025-01-10,1.2,transport,card,Metro round trip (BakuCard)
+2025-09-11,1.2,transport,card,Metro round trip (BakuCard)
+2025-07-31,14.69,,cash,Local bakery
+2025-11-21,1.2,transport,card,Metro round trip (BakuCard)
+2025-11-02,22.62,other,cash,Cash withdrawal fee
+2025-07-04,6.65,Transport,card,Taxi (Bolt)
+2025-06-29,10.94,transport,card,Taxi (Bolt)
+2025-08-09,14.19,,card,Bravo supermarket
+2025-07-06,6.25,transport,card,Taxi (Bolt)
+2025-06-18,24.81,other,card,Gift
+2025-06-24,1.2,transport,card,
+2025-08-29,5.39,cafes/restaurants,card,Coffee to go
+2025-12-07,33.0,cafes/restaurants,card,Food delivery (Wolt)
+2025-06-04,11.2,health,card,Pharmacy
+2025-02-01,26.06,entertainment,cash,Boulevard rides
+2025-11-24,1.2,transport,card,Metro round trip (BakuCard)
+2025-07-02,13.02,groceries,card,Green market
+2025-08-28,21.35,groceries,card,Araz market
+2025-10-04,17.75,transport,card,Taxi (Bolt)
+2025-10-12,43.9,cafes/restaurants,card,
+2025-12-01,60.0,health,card,Gym membership
+2025-03-07,14.98,groceries,card,Bravo supermarket
+2025-05-07,25.0,mobile/internet,card,Home internet
+2025-09-11,11.8,groceries,card,Green market
+2025-10-06,1.2,transport,card,Metro round trip (BakuCard)
+2025-05-09,21.3,other,cash,Cash withdrawal fee
+2025-09-03,26.62,,card,Azerishiq bill
+2025-12-05,20.49,groceries,cash,Green market
+2025-11-27,7.91,cafes/restaurants,card,Coffee to go
+2025-07-29,73.19,clothing,card,Zara
+2025-07-17,19.74,cafes/restaurants,card,Food delivery (Wolt)
+2025-11-04,7.72,cafes/restaurants,,Coffee to go
+2025-08-22,6.55,transport,card,Taxi (Bolt)
+2025-08-09,49.43,cafes/restaurants,card,Cafe with friends
+2025-02-02,22.31,Entertainment ,card,Boulevard rides
+2025-09-14,30.87,cafes/restaurants,cash,Cafe with friends
+2025-05-12,1.2,transport,card,Metro round trip (BakuCard)
+2025-06-11,15.74,groceries,card,Local bakery
+2025-10-24,14.47,cafes/restaurants,card,Food delivery (Wolt)
+2025-09-06,21.3,education,CASH,Printing & copies
+2025-03-05,5.27,cafes/restaurants,cash,Coffee to go
+2025-02-12,5.99,Entertainment ,card,Music subscription
+2025-12-04,1.2,transport,card,Metro round trip (BakuCard)
+2025-01-13,1.2,Transport,card,Metro round trip (BakuCard)
+2025-11-23,38.38,cafes/restaurants,cash,Food delivery (Wolt)
+2025-03-13,27.93,health,cash,Pharmacy
+2025-05-02,1.2,transport,card,Metro round trip (BakuCard)
+2025-04-01,17.2,Groceries,card,Bravo supermarket
+2025-05-16,10.91,groceries,card,Bravo supermarket
+2025-05-06,8.14,cafes/restaurants,cash,Coffee to go
+2025-07-10,14.48,education,cash,Printing & copies
+2025-08-01,60.0,health,card,Gym membership
+2025-06-17,6.95,cafes/restaurants,cash,Coffee to go
+2025-01-21,1.2,transport,card,Metro round trip (BakuCard)
+2025-01-06,1.2,transport,card,Metro round trip (BakuCard)
+2025-12-07,37.97,entertainment,cash,Boulevard rides
+2025-06-07,25.0,internet,card,Home internet
+2025-05-02,9.02,cafes/restaurants,card,Coffee to go
+2025-03-02,37.2,cafes/restaurants,cash,Cafe with friends
+2025-09-02,50.45,clothing,card,Online order (Trendyol)
+2025-03-10,7.01,cafes/restaurants,card,Coffee to go
+2025-09-10,15.0,Mobile/Internet,card,Mobile plan
+2025-12-11,11.99,transport,card,Taxi (Bolt)
+2025-10-09,12.16,groceries,cash,Araz market
+2025-04-17,11.29,groceries,card,
+2025-08-20,6.38,cafes/restaurants,card,Coffee to go
+2025-04-03,14.4,utilities,card,Azerigas bill
+2025-11-23,43.57,groceries,card,Bazarstore
+2025-05-27,5.44,cafes/restaurants,card,Coffee to go
+2025-09-18,10.12,groceries,card,Bravo supermarket
+2025-03-26,1.2,transport,card,Metro round trip (BakuCard)
+2025-11-15,30.09,entertainment,cash,Concert ticket
+2025-03-06,10.67,groceries,cash,Bravo supermarket
+2025-02-21,1.2,transport,card,Metro round trip (BakuCard)
+2025-08-23,48.26,Entertainment ,cash,Concert ticket
+2025-05-10,11.23,education,cash,Books
+2025-08-15,9.82,transport,card,Taxi (Bolt)
+2025-07-02,9.39,cafes/restaurants,card ,Coffee to go
+2025-11-24,12.09,transport,card,Taxi (Bolt)
+2025-11-26,1.2,transport,card,Metro round trip (BakuCard)
+2025-03-07,25.0,mobile/internet,card,Home internet
+2025-01-12,5.99,entertainment,card,Music subscription
+2025-09-05,1.2,transport,card,Metro round trip (BakuCard)
+2025-06-12,17.34,restaurants,card,Food delivery (Wolt)
+2025-10-15,1.2,transport,card,Metro round trip (BakuCard)
+2025-01-31,4.73,cafes/restaurants,cash,Coffee to go
+2025-10-15,6.19,groceries,cash,Green market
+2025-07-02,1.2,transport,card,Metro round trip (BakuCard)
+2025-09-06,35.02,groceries,card,Bazarstore
+2025-03-18,12.46,groceries,card,Local bakery
+2025-01-05,23.43,cafes/restaurants,cash,Cafe with friends
+2025-04-10,15.0,internet,card,Mobile plan
+2025-07-13,11.06,transport,card,Taxi (Bolt)
+2025-05-05,15.41,groceries,cash,Local bakery
+2025-02-24,1.2,transport,card,Metro round trip (BakuCard)
+2025-09-27,26.95,groceries,card,Araz market
+2025-01-08,1.2,transport,card,Metro round trip (BakuCard)
+2025-07-31,1.2,Transport,card,Metro round trip (BakuCard)
+2025-09-24,10.91,groceries,card,Green market
+2025-07-01,1.2,transport,card,Metro round trip (BakuCard)
+2025-12-27,17.17,groceries,card,Araz market
+2025-08-10,14.74,Transport,card,Taxi (Bolt)
+2025-11-03,7.98,cafes/restaurants,cash,Coffee to go
+2025-03-03,40.04,utilities,card,Azerigas bill
+2025-11-09,11.36,transport,card,Taxi (Bolt)
+2025-08-14,12.06,transport,card,Taxi (Bolt)
+2025-06-13,1.2,transport,card,Metro round trip (BakuCard)
+2025-12-13,36.97,cafes/restaurants,cash,Restaurant dinner
+2025-06-02,10.32,transport,card,Taxi (Bolt)
+2025-10-01,1.2,transport,card,Metro round trip (BakuCard)
+2025-08-29,1.2,transport,card,Metro round trip (BakuCard)
+2025-03-21,15.41,groceries,card,Green market
+2025-01-08,7.51,cafes/restaurants,card,Coffee to go
+2025-05-29,6.72,cafes/restaurants,card,Coffee to go
+2025-03-28,3.88,groceries,card,Local bakery
+2025-11-03,11.38,groceries,card,Local bakery
+2025-05-04,13.13,transport,card,Taxi (Bolt)
+2025-09-15,11.86,groceries,cash,Bazarstore
+2025-04-19,35.29,cafes/restaurants,,Food delivery (Wolt)
+2025-09-03,11.93,transport,card,Taxi (Bolt)
+2025-02-11,1.2,transport,card,Metro round trip (BakuCard)
+2025-10-07,25.0,mobile/internet,card,Home internet
+2025-12-28,9.03,transport,card,Taxi (Bolt)
+2025-01-30,20.15,groceries,card,Bravo supermarket
+2025-04-13,35.46,cafes/restaurants,card,Food delivery (Wolt)
+2025-05-31,19.19,education,card,Stationery
+2025-02-09,42.65,cafes/restaurants,cash,Food delivery (Wolt)
+2025-12-02,7.44,restaurants,card,Coffee to go
+2025-12-18,6.66,cafes/restaurants,card,Coffee to go
+2025-12-31,1.2,transport,card,Metro round trip (BakuCard)
+2025-10-03,23.73,utilities,card,Azerishiq bill
+2025-12-29,1.2,transport,card,Metro round trip (BakuCard)
